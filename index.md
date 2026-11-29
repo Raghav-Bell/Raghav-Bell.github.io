@@ -5,9 +5,8 @@ layout: page
 
 <div><h2>About</h2>
   <p>
-  <a href="/assets/raghav_resume20.6.26.pdf" target="_blank">Résumé</a>
-  <a href="/assets/raghav_cv20.6.26.pdf" target="_blank">CV</a>
-  <a href="/assets/mcv.pdf" target="_blank">Mini-CV</a>  
+  <a href="/assets/raghav_resume29.11.26.pdf" target="_blank">Résumé</a>
+  <a href="/assets/raghav_cv29.11.26.pdf" target="_blank">Curriculum Vitae</a>
     
 </p>
 <span><img  src="/assets/My.jpeg" alt="My picture" width="150" height="150" align="right" style="border-radius:50%"/></span>
